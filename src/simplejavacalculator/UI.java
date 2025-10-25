@@ -30,8 +30,7 @@ import java.awt.Font;
 import javax.swing.Box;
 import javax.swing.BoxLayout;
 
-import java.awt.Image;
-import javax.swing.ImageIcon; 
+import javax.swing.ImageIcon;
 import java.io.*;
 
 public class UI implements ActionListener {
@@ -245,59 +244,59 @@ public class UI implements ActionListener {
 
       if (checkNum != null || source == butCancel) {
          if (source == butAdd) {
-            writer(calc.calculateBi(Calculator.BiOperatorModes.add, reader()));
+            writer(calc.calculateBi(Calculator.BiOperatorModes.ADD, reader()));
             text.replaceSelection(butAdd.getText());
          }
 
          if (source == butMinus) {
-            writer(calc.calculateBi(Calculator.BiOperatorModes.minus, reader()));
+            writer(calc.calculateBi(Calculator.BiOperatorModes.MINUS, reader()));
             text.replaceSelection(butMinus.getText());
          }
 
          if (source == butMultiply) {
-            writer(calc.calculateBi(Calculator.BiOperatorModes.multiply, reader()));
+            writer(calc.calculateBi(Calculator.BiOperatorModes.MULTIPLY, reader()));
             text.replaceSelection(butMultiply.getText());
          }
 
          if (source == butDivide) {
-            writer(calc.calculateBi(Calculator.BiOperatorModes.divide, reader()));
+            writer(calc.calculateBi(Calculator.BiOperatorModes.DIVIDE, reader()));
             text.replaceSelection(butDivide.getText());
          }
          
          if (source == butxpowerofy) {
-            writer(calc.calculateBi(Calculator.BiOperatorModes.xpowerofy, reader()));
+            writer(calc.calculateBi(Calculator.BiOperatorModes.XPOWEROFY, reader()));
          }
 
          if (source == butSquare) {
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.square, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.SQUARE, reader()));
          }
 
          if (source == butSquareRoot)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.squareRoot, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.SQUARE_ROOT, reader()));
 
          if (source == butOneDividedBy)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.oneDividedBy, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.ONE_DIVIDED_BY, reader()));
 
          if (source == butCos)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.cos, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.COS, reader()));
 
          if (source == butSin)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.sin, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.SIN, reader()));
 
          if (source == butTan)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.tan, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.TAN, reader()));
 
          if (source == butlog)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.log, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.LOG, reader()));
 
          if (source == butln)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.ln, reader())); 
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.LN, reader()));
 
          if (source == butrate)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.rate, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.RATE, reader()));
 
          if (source == butabs)
-            writer(calc.calculateMono(Calculator.MonoOperatorModes.abs, reader()));
+            writer(calc.calculateMono(Calculator.MonoOperatorModes.ABS, reader()));
 
          if (source == butEqual)
             writer(calc.calculateEqual(reader()));
